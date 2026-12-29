@@ -1,0 +1,12 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Do not ignore scientific NPZ/JSON checkpoints or result tables.
