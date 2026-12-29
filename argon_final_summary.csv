@@ -1,0 +1,2 @@
+N,Valid_replicates,Target_temperature_K,Mean_temperature_K,Reduced_density,Mean_reduced_D,D_SI,D_SD,D_CI95_lower,D_CI95_upper,Experimental_D,Rahman_D,Experimental_deviation_percent,Rahman_deviation_percent,Maximum_energy_deviation_percent
+864,5,94.4,94.27697912128215,0.8141029801999188,0.045593119188081115,2.4396148839213136e-09,5.652525736119579e-11,2.3694295068667145e-09,2.5098002609759127e-09,2.83e-09,2.43e-09,-13.794527069918244,0.3956742354450019,0.012982997218183316
